@@ -20,6 +20,7 @@ Install one skill:
 npx skills add valentijnkap/agent-skills --skill project-init
 npx skills add valentijnkap/agent-skills --skill create-pr-enhanced
 npx skills add valentijnkap/agent-skills --skill update-pr-enhanced
+npx skills add valentijnkap/agent-skills --skill ai-workflow-audit
 ```
 
 ## Skills
@@ -29,6 +30,7 @@ npx skills add valentijnkap/agent-skills --skill update-pr-enhanced
 | `project-init` | Initialize a project with README, context-aware AGENTS.md, and a GitHub pull request template. | [skills/project-init/README.md](skills/project-init/README.md) |
 | `create-pr-enhanced` | Open or draft a pull request using the current repository's PR template and contribution rules. | [skills/create-pr-enhanced/README.md](skills/create-pr-enhanced/README.md) |
 | `update-pr-enhanced` | Update an existing pull request body from its current message and latest committed changes. | [skills/update-pr-enhanced/README.md](skills/update-pr-enhanced/README.md) |
+| `ai-workflow-audit` | Read-only audit of AI token usage, context management, model routing, and agent workflow efficiency. | [skills/ai-workflow-audit/README.md](skills/ai-workflow-audit/README.md) |
 
 ## Layout
 
@@ -44,9 +46,15 @@ agent-skills/
     ├── create-pr-enhanced/
     │   ├── README.md
     │   └── SKILL.md
-    └── update-pr-enhanced/
+    ├── update-pr-enhanced/
+    │   ├── README.md
+    │   └── SKILL.md
+    └── ai-workflow-audit/
         ├── README.md
-        └── SKILL.md
+        ├── SKILL.md
+        ├── reference.md
+        ├── report-template.md
+        └── scripts/
 ```
 
 The skills CLI discovers skills in `skills/<name>/SKILL.md`. Do not add a `SKILL.md` at the repository root; that would hide the other skills.
